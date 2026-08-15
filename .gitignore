@@ -1,0 +1,88 @@
+# =====================
+# Dependencies
+# =====================
+node_modules/
+.pnp
+.pnp.js
+
+# =====================
+# Build outputs
+# =====================
+dist/
+build/
+client/dist/
+client/build/
+server/dist/
+server/build/
+*.tsbuildinfo
+
+# =====================
+# Environment variables (NEVER commit secrets)
+# =====================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+client/.env
+server/.env
+
+# =====================
+# Logs
+# =====================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =====================
+# Runtime / OS artifacts
+# =====================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =====================
+# Editor / IDE
+# =====================
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =====================
+# Uploads / user-generated content
+# =====================
+uploads/
+server/uploads/
+
+# =====================
+# Testing
+# =====================
+coverage/
+.nyc_output/
+
+# =====================
+# Docker
+# =====================
+# Keep docker-compose.yml tracked; ignore override files
+docker-compose.override.yml
+.dockerenv
+
+# =====================
+# Misc
+# =====================
+*.pem
+.cache/
+.temp/
+.tmp/
