@@ -133,7 +133,7 @@ Redis is optional and only needed for production-grade horizontal scaling:
 - A [MongoDB Atlas](https://www.mongodb.com/atlas) account (free tier works perfectly)
 - Git
 
-> **No Docker required.** The project connects directly to MongoDB Atlas, so no local database installation is needed.
+> **No Docker required.** The project connects directly to MongoDB Atlas, so no local database installation is needed (the included `docker-compose.yml` is optional if you prefer running MongoDB locally).
 
 ### Installation
 
